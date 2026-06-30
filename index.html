@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RadTech Motivation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5fbf7;
+    color:#1f2937;
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    background:linear-gradient(135deg,#0f766e,#16a34a);
+    color:white;
+}
+
+.hero{
+    max-width:800px;
+}
+
+.hero h1{
+    font-size:3.5rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    line-height:1.8;
+    opacity:0.95;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:14px 30px;
+    background:white;
+    color:#15803d;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    color:#166534;
+    font-size:2rem;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#15803d;
+    margin-bottom:10px;
+}
+
+.quote-section{
+    background:linear-gradient(135deg,#dcfce7,#ecfdf5);
+    text-align:center;
+}
+
+.quote{
+    max-width:800px;
+    margin:auto;
+    font-size:1.5rem;
+    font-weight:600;
+    color:#166534;
+}
+
+.daily{
+    text-align:center;
+}
+
+#motivation{
+    margin-top:25px;
+    font-size:1.3rem;
+    color:#166534;
+    font-weight:600;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:50px;
+    background:#16a34a;
+    color:white;
+    cursor:pointer;
+    font-size:1rem;
+    transition:.3s;
+}
+
+button:hover{
+    background:#15803d;
+}
+
+footer{
+    background:#14532d;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+.hero h1{
+    font-size:2.4rem;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="hero">
+        <h1>Future Radiologic Technologist Sofia</h1>
+        <p>
+            Every X-ray, CT Scan, MRI, and patient interaction brings you one step closer
+            to becoming a skilled healthcare professional. Keep learning, keep pushing,
+            and trust your journey.
+        </p>
+        <a href="#motivate" class="btn">Get Inspired</a>
+    </div>
+</header>
+
+<section>
+    <div class="section-title">
+        <h2>Why You Started</h2>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🩻 Save Lives</h3>
+            <p>
+                Diagnostic imaging helps doctors detect diseases and make life-saving decisions.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>📚 Keep Learning</h3>
+            <p>
+                Every lesson today becomes a skill that will help your future patients.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💚 Be Proud</h3>
+            <p>
+                Not everyone can handle the challenges of RadTech. You are building something meaningful.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="quote-section">
+    <div class="quote">
+        "Behind every clear image is a dedicated Radiologic Technology student who never gave up."
+    </div>
+</section>
+
+<section class="daily" id="motivate">
+    <div class="section-title">
+        <h2>Daily Motivation</h2>
+    </div>
+
+    <button onclick="showMotivation()">Show Motivation</button>
+
+    <div id="motivation">
+        Click the button to get inspired.
+    </div>
+</section>
+
+<footer>
+    <p>Made for Future RadTech Professionals - Developed by Alexis 💚</p>
+</footer>
+
+<script>
+const messages = [
+"Your future patients need the knowledge you're learning today.",
+"Every difficult exam is preparing you for a successful career.",
+"Progress is progress, even if it's slow.",
+"You are stronger than your stress and smarter than your doubts.",
+"One day you'll look back and be proud you didn't quit.",
+"Radiologic Technology is challenging because your future role matters.",
+"Keep studying. Your dreams are worth the effort.",
+"Small daily improvements create extraordinary results."
+];
+
+function showMotivation(){
+    const random = Math.floor(Math.random() * messages.length);
+    document.getElementById("motivation").innerHTML = messages[random];
+}
+</script>
+
+</body>
+</html>
